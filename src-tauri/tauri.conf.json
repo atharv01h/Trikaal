@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "TRIKAAL",
+  "version": "0.1.3",
+  "identifier": "in.trikaal.desktop",
+  "build": {
+    "beforeBuildCommand": "npm.cmd run build",
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm.cmd run dev"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "TRIKAAL · त्रिकाल",
+        "width": 1280,
+        "height": 840,
+        "minWidth": 800,
+        "minHeight": 620
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src blob: ipc: http://ipc.localhost; img-src 'self' asset: data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; frame-src blob:"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "publisher": "Atharv Hatwar",
+    "copyright": "Copyright © 2026 Atharv Hatwar",
+    "category": "Education",
+    "shortDescription": "Offline Indian astrology observatory",
+    "icon": [
+      "icons/icon.ico",
+      "icons/128x128.png"
+    ],
+    "resources": [
+      "resources/**/*"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "offlineInstaller"
+      },
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

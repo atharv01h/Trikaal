@@ -1,0 +1,1 @@
+Contribution tables and reference cases are derived from PyJHora, copyright Open Astro Technologies, USA, modified by Sundar Sundaresan. AGPL-3.0-or-later. The CSV tables are unmodified upstream data. The ashtakavarga JSON contains the seven graha target rows from const.py. Source revision 12d4e78b90eacae811fad03bd5937efb42b54131. https://github.com/naturalstupid/PyJHora

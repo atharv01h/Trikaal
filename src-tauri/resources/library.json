@@ -1,0 +1,37 @@
+[
+  [
+    "Lunar mansion and pada",
+    "Divide sidereal ecliptic longitude into 27 equal mansions. Each mansion has four equal padas. A new interval starts at its lower boundary.",
+    "PyJHora · panchanga/drik.py · nakshatra"
+  ],
+  [
+    "Vimshottari balance",
+    "The Moon's birth mansion sets the first major ruler. The fraction of that mansion already traversed sets the fraction of the first period elapsed. TRIKAAL uses 365.25 days per year.",
+    "PyJHora · horoscope/dhasa/graha/vimsottari.py"
+  ],
+  [
+    "Navamsha",
+    "Each sign has nine equal divisions. Movable signs start from themselves, fixed signs from their ninth sign, and dual signs from their fifth sign. The ascendant in high divisions is especially sensitive to recorded birth time.",
+    "PyJHora · horoscope/chart/charts.py · navamsa_chart"
+  ],
+  [
+    "Tithi and paksha",
+    "Subtract the Sun’s longitude from the Moon’s and wrap into one revolution. Each 12 degrees begins a new lunar day. The first fifteen belong to the waxing fortnight.",
+    "Swiss Ephemeris · swe_calc_ut; PyJHora · drik.py · tithi"
+  ],
+  [
+    "KP subdivisions",
+    "Split each nakshatra in Vimshottari order, starting with its star lord. Subdivision widths are proportional to each ruler’s share of the 120-year cycle. Repeat within a sub for its sub-sub-lord.",
+    "PyJHora · horoscope/chart/charts.py · get_KP_lords_from_planet_positions"
+  ],
+  [
+    "Rise and set",
+    "Rise and set use the apparent upper limb at sea level, with atmospheric refraction. Terrain and local atmospheric conditions affect direct observations.",
+    "Swiss Ephemeris programmer’s manual §6 · swe_rise_trans"
+  ],
+  [
+    "Calculation frame",
+    "TRIKAAL computes apparent geocentric longitudes. The sidereal setting subtracts an ayanamsa from the tropical frame. A planet’s negative longitudinal speed indicates apparent retrograde motion.",
+    "Swiss Ephemeris programmer’s manual · swe_calc_ut and sidereal positions"
+  ]
+]

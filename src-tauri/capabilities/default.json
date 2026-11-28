@@ -1,0 +1,1 @@
+{"identifier":"desktop","description":"Local desktop commands and native file pickers","windows":["main"],"permissions":["core:default","dialog:allow-save","dialog:allow-open"]}

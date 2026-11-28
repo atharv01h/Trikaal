@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Shruti",
+    "description": "Essential wisdom and fast everyday guidance.",
+    "repo": "LiquidAI/LFM2.5-1.2B-Instruct-GGUF",
+    "revision": "8ed288026e23958ad9dfa92d53ed773a8eee7125",
+    "file": "LFM2.5-1.2B-Instruct-Q4_K_M.gguf",
+    "sha256": "b1b3de114215d9507409a662a501a631095a479a419584e8a2ded6304b19b4f5",
+    "bytes": 730895168,
+    "license": "Liquid AI · LFM Open License 1.0"
+  },
+  {
+    "name": "Maharishi",
+    "description": "Specialized Vedic astrology intelligence.",
+    "repo": "UX4567/Kartik-Kundli-AI-3B-v3.0",
+    "revision": "f4704eb99d11a4054c14c3b51e11d7062b11e1c6",
+    "file": "Kartik-Kundli-v3.0-q4_k_m.gguf",
+    "sha256": "aec66c8ed5c0f143f1430a27faa236664c0e49e3a0aaef680f61faf89cb6557f",
+    "bytes": 1929903072,
+    "license": "UX4567 · publisher declares Apache-2.0; Qwen base terms also require review"
+  },
+  {
+    "name": "Medha",
+    "description": "Advanced analytical intelligence.",
+    "repo": "unsloth/Qwen3.5-4B-GGUF",
+    "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+    "file": "Qwen3.5-4B-Q4_K_M.gguf",
+    "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "bytes": 2740937888,
+    "license": "Qwen · Unsloth quantization · Apache-2.0"
+  },
+  {
+    "name": "Prajna",
+    "description": "Extended readings for larger systems.",
+    "repo": "iamaigeek/astro-v2-8b-gguf",
+    "revision": "5185e6400e7e5b5acb3b7f1f7c490370e1935269",
+    "file": "astro-v2-8b.Q4_K_M.gguf",
+    "sha256": "4b1898f08f1ef9476ff4221f6eeee6162a2766c4b8dfa6bb70b7f75bfb1ccf5d",
+    "bytes": 5027783584,
+    "license": "iamaigeek · publisher declares Apache-2.0; base license review pending"
+  }
+]
