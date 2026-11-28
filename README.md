@@ -15,6 +15,7 @@ Created & Developed by **[Atharv Hatwar](https://github.com/atharv01h)**
 [![Ephemeris](https://img.shields.io/badge/Ephemeris-Swiss%20Ephemeris%202.10.04-755319?style=flat-square)](DATA_SOURCES.md)
 [![Offline](https://img.shields.io/badge/Privacy-100%25%20Offline%20%26%20Local-3f8f6b?style=flat-square)](PRIVACY.md)
 [![License](https://img.shields.io/badge/License-AGPL--3.0--only-blue?style=flat-square)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/atharv01h/Trikaal?style=flat-square&label=Windows%20x64%20Release&color=e2c58c)](https://github.com/atharv01h/Trikaal/releases/latest)
 
 [Features](#-core-capabilities) · [UI Showcase](#-desktop-ui-showcase) · [Local AI Jyotish](#-local-ai-jyotish) · [Run Locally](#-run-locally) · [Build & Verify](#-build-and-verify) · [Architecture](#-architecture--tech-stack) · [Support](#-creator--support)
 
@@ -110,8 +111,10 @@ TRIKAAL ships with **Sutra** (instant, deterministic evidence retrieval that req
 
 ## 🚀 Run Locally
 
-1. **Installer (Recommended):** Run the current-user Windows x64 NSIS setup executable (`TRIKAAL_0.1.3_x64-setup.exe`), which includes Microsoft's offline **WebView2** installer.
-2. **Portable ZIP:** On Windows machines that already have the WebView2 Runtime, extract the entire portable archive (`TRIKAAL-0.1.3-windows-x64-portable.zip`) into one folder (keeping `trikaal.exe` alongside its `resources` directory) and run `trikaal.exe`.
+Download the latest Windows x64 binaries from **[GitHub Releases](https://github.com/atharv01h/Trikaal/releases/latest)**:
+
+1. **Installer (Recommended):** Download and run **`TRIKAAL_0.1.3_x64-setup.exe`** (current-user NSIS installer, includes Microsoft's offline **WebView2** runtime installer).
+2. **Portable ZIP:** On Windows machines that already have the WebView2 Runtime, download **`TRIKAAL-0.1.3-windows-x64-portable.zip`**, extract the entire archive into one folder (keeping `trikaal.exe` alongside its `resources` directory), and run `trikaal.exe`.
 
 Both editions ship with the Swiss Ephemeris data files (`sepl_18.se1`, `semo_18.se1`), `GeoNames cities15000`, classical reference tables, and the local inference runtime. Profiles and settings are stored locally under `%LOCALAPPDATA%\in.trikaal.desktop`.
 
